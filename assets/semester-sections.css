@@ -1,0 +1,181 @@
+.extra-semester-page {
+  --extra-panel: rgba(15, 25, 43, 0.82);
+  --extra-panel-strong: rgba(22, 36, 58, 0.94);
+  --extra-line: rgba(148, 163, 184, 0.18);
+  --extra-text: #edf5ff;
+  --extra-muted: #9db0c8;
+}
+
+.extra-semester-page .extra-main {
+  box-sizing: border-box;
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 36px 0 52px;
+}
+
+.extra-semester-page .extra-header {
+  margin-bottom: 30px;
+}
+
+.extra-semester-page .extra-section-list {
+  display: grid;
+  gap: 18px;
+}
+
+.extra-semester-page .extra-section {
+  padding: 22px;
+  border: 1px solid var(--extra-line);
+  border-radius: 20px;
+  background: var(--extra-panel);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(14px);
+}
+
+.extra-semester-page .extra-section-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 17px;
+}
+
+.extra-semester-page .extra-section-code {
+  display: grid;
+  width: 48px;
+  height: 42px;
+  flex: 0 0 48px;
+  place-items: center;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 13px;
+  background: rgba(56, 189, 248, 0.1);
+  color: #7dd3fc;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.extra-semester-page .extra-section-head h2 {
+  margin: 0;
+  color: var(--extra-text);
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.extra-semester-page .extra-section-head p {
+  margin: 4px 0 0;
+  color: var(--extra-muted);
+  font-size: 0.88rem;
+}
+
+.extra-semester-page .extra-paper-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.extra-semester-page .extra-paper {
+  display: flex;
+  min-height: 112px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  box-sizing: border-box;
+  padding: 15px 16px;
+  border: 1px solid var(--extra-line);
+  border-radius: 15px;
+  background: var(--extra-panel-strong);
+  color: var(--extra-text);
+  text-decoration: none;
+}
+
+.extra-semester-page .extra-paper-link {
+  transition: border-color 140ms ease, transform 140ms ease, background 140ms ease;
+}
+
+.extra-semester-page .extra-paper-link:hover,
+.extra-semester-page .extra-paper-link:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.55);
+  background: rgba(24, 43, 67, 0.98);
+  outline: none;
+}
+
+.extra-semester-page .extra-paper-pending {
+  background: rgba(14, 24, 40, 0.66);
+}
+
+.extra-semester-page .extra-paper-title {
+  font-size: 0.99rem;
+  font-weight: 750;
+}
+
+.extra-semester-page .extra-paper-detail {
+  color: var(--extra-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.extra-semester-page .extra-paper-state {
+  margin-top: auto;
+  color: #fcd34d;
+  font-size: 0.75rem;
+  font-weight: 750;
+}
+
+.extra-semester-page .extra-paper-state.is-live {
+  color: #6ee7b7;
+}
+
+.extra-semester-page .extra-empty {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 16px;
+  border: 1px dashed var(--extra-line);
+  border-radius: 15px;
+  color: var(--extra-muted);
+}
+
+.extra-semester-page .extra-empty-mark {
+  color: #7dd3fc;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.extra-semester-page .extra-empty p {
+  margin: 0;
+}
+
+.extra-semester-page .extra-empty strong {
+  color: var(--extra-text);
+}
+
+.extra-semester-page .extra-footnote,
+.extra-semester-page .extra-footer {
+  color: var(--extra-muted);
+  text-align: center;
+  font-size: 0.84rem;
+}
+
+.extra-semester-page .extra-footnote {
+  margin: 20px 0 0;
+}
+
+.extra-semester-page .extra-footer {
+  padding: 0 16px 26px;
+}
+
+@media (max-width: 560px) {
+  .extra-semester-page .extra-main {
+    width: min(100% - 22px, 1120px);
+    padding-top: 24px;
+  }
+
+  .extra-semester-page .extra-section {
+    padding: 16px;
+    border-radius: 17px;
+  }
+
+  .extra-semester-page .extra-paper-grid {
+    grid-template-columns: 1fr;
+  }
+}
